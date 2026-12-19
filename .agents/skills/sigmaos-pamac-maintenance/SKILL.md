@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pamac-maintenance
-description: Maintain SigmaOS-pamac (system): pamac component: real implementation with passing tests.
+description: "Maintain SigmaOS-pamac (system): pamac component: real implementation with passing tests."
 ---
 
 # SigmaOS-pamac Maintenance & Parity Skill
