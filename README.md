@@ -1,6 +1,6 @@
 # SigmaOS-pamac
 
-No GitHub description is set; component scope remains unclassified.
+pamac component: real implementation with passing tests.
 
 - **Category:** Package Management
 - **Engine:** package_manager
