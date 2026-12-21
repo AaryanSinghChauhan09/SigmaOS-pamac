@@ -7,7 +7,7 @@ description = "pamac component: real implementation with passing tests."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-pamac"]
 depends_on = []
 
 [maturity]
