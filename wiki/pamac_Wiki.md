@@ -4,7 +4,7 @@ pamac component: real implementation with passing tests
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-pamac`
 - **Maturity:** Implemented
 - **Language:** rust
 
